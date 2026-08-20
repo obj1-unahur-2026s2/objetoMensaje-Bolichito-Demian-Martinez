@@ -1,50 +1,140 @@
+// Cosas
 object remera{
     var material = lino
     var color = rojo
     var peso = 800
+
+    method esDeMaterialBrillante(){
+        return material.esBrillante()
+    }
+
+    method esDeColorFuerte(){
+        return color.esColorFuerte()
+    }
 }
 
 object pelota{
     var material = cuero
     var color = pardo
     var peso = 1300
+
+    method esDeMaterialBrillante(){
+        return material.esBrillante()
+    }
+
+    method esDeColorFuerte(){
+        return color.esColorFuerte()
+    }
 }
 
 object biblioteca{
     var material = madera
     var color = verde
     var peso = 8000
+
+    method esDeMaterialBrillante(){
+        return material.esBrillante()
+    }
+
+    method esDeColorFuerte(){
+        return color.esColorFuerte()
+    }
 }
 
 object muñeco{
     var material = vidrio
     var color = celeste
     var peso = 50
+
+    method esDeMaterialBrillante(){
+        return material.esBrillante()
+    }
+
+    method esDeColorFuerte(){
+        return color.esColorFuerte()
+    }
 }
 
 object placa{
     var material = cobre
     var color = rojo
     var peso = 100
+
+    method esDeMaterialBrillante(){
+        return material.esBrillante()
+    }
+
+    method esDeColorFuerte(){
+        return color.esColorFuerte()
+    }
 }
 
+// Materiales
 object lino{
-    var esDeMaterialBrillante = false
+    var esBrillante = false
 
-    method material(){
-        return self.esDeMaterialBrillante()
+    method esBrillante(){
+        return esBrillante
     }
 }
 object cuero{
-    var esDeMaterialBrillante = false
+    var esBrillante = false
+
+    method esBrillante(){
+        return esBrillante
+    }
 }
 object madera{
-    var esDeMaterialBrillante = false
+    var esBrillante = false
+
+    method esBrillante(){
+        return esBrillante
+    }
 }
 object vidrio{
-    var esDeMaterialBrillante = true
+    var esBrillante = true
+
+    method esBrillante(){
+        return esBrillante
+    }
 }
 object cobre{
-    var esDeMaterialBrillante = true
+    var esBrillante = true
+
+    method esBrillante(){
+        return esBrillante
+    }
 }
 
+// Colores
+object rojo{
+    var esColorFuerte = true
+
+    method esColorFuerte(){
+        return esColorFuerte
+    }
+}
+
+object verde{
+    var esColorFuerte = true
+
+    method esColorFuerte(){
+        return esColorFuerte
+    }
+}
+
+object celeste{
+    var esColorFuerte = false
+
+    method esColorFuerte(){
+        return esColorFuerte
+    }
+}
+
+object pardo{
+    var esColorFuerte = false
+
+    method esColorFuerte(){
+        return esColorFuerte
+    }
+}
