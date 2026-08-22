@@ -1,3 +1,4 @@
+import cosas.*
 object rosa{
     method leGusta(cosa){
         return cosa.peso() <= 2000
@@ -22,6 +23,6 @@ object juan{
     }
 
     method pesaEntre1200Y1800(cosa){
-        return cosa.peso().between(1200,1800)
+        return cosa.peso() >= 1200 and cosa.peso() <= 1800
     }
 }

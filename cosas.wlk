@@ -101,6 +101,10 @@ object muñeco{
     method esDeColorFuerte(){
         return color.esColorFuerte()
     }
+
+    method cambiarColor(nuevoColor){
+        color = nuevoColor
+    }
 }
 
 object placa{
@@ -126,6 +130,106 @@ object placa{
 
     method esDeColorFuerte(){
         return color.esColorFuerte()
+    }
+
+    method cambiarColor(nuevoColor){
+        color = nuevoColor
+    }
+
+    method cambiarPeso(nuevoPeso){
+        peso = nuevoPeso
+    }
+}
+
+object arito{
+    var material = cobre
+    var color = celeste
+    var peso = 180
+
+    method material(){
+        return material
+    }
+
+    method color(){
+        return color
+    }
+
+    method peso(){
+        return peso
+    }
+
+    method esDeMaterialBrillante(){
+        return material.esBrillante()
+    }
+
+    method esDeColorFuerte(){
+        return color.esColorFuerte()
+    }
+}
+
+object banquito{
+    var material = madera
+    var color = naranja
+    var peso = 1700
+
+    method material(){
+        return material
+    }
+
+    method color(){
+        return color
+    }
+
+    method peso(){
+        return peso
+    }
+
+    method esDeMaterialBrillante(){
+        return material.esBrillante()
+    }
+
+    method esDeColorFuerte(){
+        return color.esColorFuerte()
+    }
+
+    method cambiarColor(nuevoColor){
+        color = nuevoColor
+    }
+}
+
+object cajita{
+    var material = cobre
+    var color = rojo
+    var peso = 400
+    var contenido = remera
+
+    method material(){
+        return material
+    }
+
+    method color(){
+        return color
+    }
+
+    method peso(){
+        return peso + contenido.peso()
+    }
+
+    method contenido(){
+        return contenido
+    }
+
+    method esDeMaterialBrillante(){
+        return material.esBrillante()
+    }
+
+    method esDeColorFuerte(){
+        return color.esColorFuerte()
+    }
+
+    method guardarAdentro(cosa){
+        contenido = cosa
+        peso = peso + cosa.peso()
     }
 }
 
@@ -193,6 +297,14 @@ object celeste{
 
 object pardo{
     var esColorFuerte = false
+
+    method esColorFuerte(){
+        return esColorFuerte
+    }
+}
+
+object naranja{
+    var esColorFuerte = true
 
     method esColorFuerte(){
         return esColorFuerte
