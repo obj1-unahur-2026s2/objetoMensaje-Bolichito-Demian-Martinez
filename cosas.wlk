@@ -4,6 +4,18 @@ object remera{
     var color = rojo
     var peso = 800
 
+    method material(){
+        return material
+    }
+
+    method color(){
+        return color
+    }
+
+    method peso(){
+        return peso
+    }
+    
     method esDeMaterialBrillante(){
         return material.esBrillante()
     }
@@ -17,6 +29,18 @@ object pelota{
     var material = cuero
     var color = pardo
     var peso = 1300
+
+    method material(){
+        return material
+    }
+
+    method color(){
+        return color
+    }
+
+    method peso(){
+        return peso
+    }
 
     method esDeMaterialBrillante(){
         return material.esBrillante()
@@ -32,6 +56,18 @@ object biblioteca{
     var color = verde
     var peso = 8000
 
+    method material(){
+        return material
+    }
+
+    method color(){
+        return color
+    }
+
+    method peso(){
+        return peso
+    }
+
     method esDeMaterialBrillante(){
         return material.esBrillante()
     }
@@ -46,6 +82,18 @@ object muñeco{
     var color = celeste
     var peso = 50
 
+    method material(){
+        return material
+    }
+
+    method color(){
+        return color
+    }
+
+    method peso(){
+        return peso
+    }
+
     method esDeMaterialBrillante(){
         return material.esBrillante()
     }
@@ -59,6 +107,18 @@ object placa{
     var material = cobre
     var color = rojo
     var peso = 100
+
+    method material(){
+        return material
+    }
+
+    method color(){
+        return color
+    }
+
+    method peso(){
+        return peso
+    }
 
     method esDeMaterialBrillante(){
         return material.esBrillante()
